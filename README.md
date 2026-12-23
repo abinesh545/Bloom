@@ -6,8 +6,7 @@ Bloom is a premium, private, offline-first personal wellness and lifestyle PWA. 
 
 Bloom is a **lifestyle journal, not a medical service**. It never diagnoses, never sells data, and never invents statistics. Missing records stay missing — they are not filled in or treated as zero. Nutrition values and cycle dates shown anywhere in the app are **estimates**.
 
-- **Live app (GitHub Pages):** https://abidharsh1320.github.io/Bloom/
-- **Source:** https://github.com/abidharsh1320/Bloom
+
 
 ---
 
