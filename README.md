@@ -6,8 +6,6 @@ Bloom is a premium, private, offline-first personal wellness and lifestyle PWA. 
 
 Bloom is a **lifestyle journal, not a medical service**. It never diagnoses, never sells data, and never invents statistics. Missing records stay missing — they are not filled in or treated as zero. Nutrition values and cycle dates shown anywhere in the app are **estimates**.
 
-
-
 ---
 
 ## Highlights
@@ -97,12 +95,12 @@ Open the preview URL, let the page load once, then stop the preview server and r
 
 ## Deploying to GitHub Pages
 
-The repository includes a workflow at `.github/workflows/deploy.yml` that builds and deploys Bloom on every push to `main`.
+Bloom can be deployed on GitHub Pages. The repository includes a workflow at `.github/workflows/deploy.yml` that builds and deploys Bloom on every push to `main`.
 
-1. Push this project to the `main` branch of https://github.com/abidharsh1320/Bloom.
+1. Push this project to the `main` branch of your GitHub repository.
 2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
 3. The workflow runs `npm ci`, `npm run build`, and deploys `dist/` to Pages. When `GITHUB_ACTIONS=true` (set automatically by GitHub), Vite builds with the `/Bloom/` base path so assets resolve correctly under the project site.
-4. Your app is available at https://abidharsh1320.github.io/Bloom/.
+4. Once the workflow finishes, the app is live on GitHub Pages.
 
 Local builds use the relative base `./`, so `npm run preview` and sub-path hosting work without extra configuration. Routing uses hash URLs (`/#/nutrition`), and the service worker's navigation fallback makes deep links work offline.
 
